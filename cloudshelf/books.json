@@ -1,0 +1,162 @@
+[
+  {
+    "title": "Clean Code",
+    "author": "Robert C. Martin",
+    "category": "Programming",
+    "cover": "https://picsum.photos/400/600?random=1",
+    "pdf": "https://www.w3.org/WAI/ER/tests/xhtml/testfiles/resources/pdf/dummy.pdf",
+    "rating": 5
+  },
+  {
+    "title": "AWS Basics",
+    "author": "Amazon Web Services",
+    "category": "Cloud",
+    "cover": "https://picsum.photos/400/600?random=2",
+    "pdf": "https://www.w3.org/WAI/ER/tests/xhtml/testfiles/resources/pdf/dummy.pdf",
+    "rating": 4
+  },
+  {
+    "title": "Artificial Intelligence",
+    "author": "John Smith",
+    "category": "AI",
+    "cover": "https://picsum.photos/400/600?random=3",
+    "pdf": "https://www.w3.org/WAI/ER/tests/xhtml/testfiles/resources/pdf/dummy.pdf",
+    "rating": 5
+  },
+  {
+    "title": "HTML & CSS",
+    "author": "David McFarland",
+    "category": "Web",
+    "cover": "https://picsum.photos/400/600?random=4",
+    "pdf": "https://www.w3.org/WAI/ER/tests/xhtml/testfiles/resources/pdf/dummy.pdf",
+    "rating": 4
+  },
+  {
+    "title": "JavaScript Guide",
+    "author": "Mozilla",
+    "category": "Programming",
+    "cover": "https://picsum.photos/400/600?random=5",
+    "pdf": "https://www.w3.org/WAI/ER/tests/xhtml/testfiles/resources/pdf/dummy.pdf",
+    "rating": 5
+  },
+  {
+    "title": "Machine Learning",
+    "author": "Andrew Ng",
+    "category": "AI",
+    "cover": "https://picsum.photos/400/600?random=6",
+    "pdf": "https://www.w3.org/WAI/ER/tests/xhtml/testfiles/resources/pdf/dummy.pdf",
+    "rating": 5
+  },
+  {
+    "title": "Docker Essentials",
+    "author": "Nigel Poulton",
+    "category": "Cloud",
+    "cover": "https://picsum.photos/400/600?random=7",
+    "pdf": "https://www.w3.org/WAI/ER/tests/xhtml/testfiles/resources/pdf/dummy.pdf",
+    "rating": 4
+  },
+  {
+    "title": "Responsive Web Design",
+    "author": "freeCodeCamp",
+    "category": "Web",
+    "cover": "https://picsum.photos/400/600?random=8",
+    "pdf": "https://www.w3.org/WAI/ER/tests/xhtml/testfiles/resources/pdf/dummy.pdf",
+    "rating": 5
+  },
+  {
+    "title": "The Brothers Karamazov",
+    "author": "Fyodor Dostoevsky",
+    "category": "Classic",
+    "cover": "https://picsum.photos/400/600?random=9",
+    "pdf": "https://www.gutenberg.org/ebooks/28054",
+    "rating": 5
+  },
+  {
+    "title": "Crime and Punishment",
+    "author": "Fyodor Dostoevsky",
+    "category": "Classic",
+    "cover": "https://picsum.photos/400/600?random=10",
+    "pdf": "https://www.gutenberg.org/ebooks/2554",
+    "rating": 5
+  },
+  {
+    "title": "Notes from Underground",
+    "author": "Fyodor Dostoevsky",
+    "category": "Classic",
+    "cover": "https://picsum.photos/400/600?random=11",
+    "pdf": "https://www.gutenberg.org/ebooks/600",
+    "rating": 5
+  },
+  {
+    "title": "The Trial",
+    "author": "Franz Kafka",
+    "category": "Classic",
+    "cover": "https://picsum.photos/400/600?random=12",
+    "pdf": "https://www.gutenberg.org/ebooks/7849",
+    "rating": 5
+  },
+  {
+    "title": "The Metamorphosis",
+    "author": "Franz Kafka",
+    "category": "Classic",
+    "cover": "https://picsum.photos/400/600?random=13",
+    "pdf": "https://www.gutenberg.org/ebooks/5200",
+    "rating": 5
+  },
+  {
+    "title": "The Castle",
+    "author": "Franz Kafka",
+    "category": "Classic",
+    "cover": "https://picsum.photos/400/600?random=14",
+    "pdf": "https://www.gutenberg.org/ebooks/7849",
+    "rating": 5
+  },
+  {
+    "title": "Lord of the Mysteries",
+    "author": "Cuttlefish That Loves Diving",
+    "category": "Web Novel",
+    "cover": "https://picsum.photos/400/600?random=15",
+    "pdf": "https://www.webnovel.com/book/lord-of-mysteries_11022733006234505",
+    "rating": 5
+  },
+  {
+    "title": "Shadow Slave",
+    "author": "Guiltythree",
+    "category": "Web Novel",
+    "cover": "https://picsum.photos/400/600?random=16",
+    "pdf": "https://www.webnovel.com/book/shadow-slave_22196546206090805",
+    "rating": 5
+  },
+  {
+    "title": "Omniscient Reader's Viewpoint",
+    "author": "Sing Shong",
+    "category": "Web Novel",
+    "cover": "https://picsum.photos/400/600?random=17",
+    "pdf": "https://www.webnovel.com/",
+    "rating": 5
+  },
+  {
+    "title": "Reverend Insanity",
+    "author": "Gu Zhen Ren",
+    "category": "Web Novel",
+    "cover": "https://picsum.photos/400/600?random=18",
+    "pdf": "https://www.webnovel.com/",
+    "rating": 5
+  },
+  {
+    "title": "The Beginning After The End",
+    "author": "TurtleMe",
+    "category": "Web Novel",
+    "cover": "https://picsum.photos/400/600?random=19",
+    "pdf": "https://tapas.io/series/tbate",
+    "rating": 5
+  },
+  {
+    "title": "Mother of Learning",
+    "author": "Domagoj Kurmaic",
+    "category": "Web Novel",
+    "cover": "https://picsum.photos/400/600?random=20",
+    "pdf": "https://www.royalroad.com/fiction/21220/mother-of-learning",
+    "rating": 5
+  }
+]
